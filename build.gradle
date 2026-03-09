@@ -21,7 +21,6 @@ group = 'li.cil.ceres'
 
 java.toolchain {
     languageVersion = JavaLanguageVersion.of(17)
-    vendor = JvmVendorSpec.ADOPTOPENJDK
 }
 
 repositories {
